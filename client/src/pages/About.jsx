@@ -21,7 +21,7 @@ export default function About() {
         <div className="text-2xl flex flex-col gap-5">
           <p>
             Welcome to TechVoyage! This blog was developed as a collaborative
-            project by Shubham Singh, Anubhav Tiwari, and Vishakha Chaudhary.
+            project by Yaman Raj Singh, Anubhav Tiwari, and Vishakha Chaudhary.
             The team, comprising passionate developers, aims to share insights
             and ideas with the tech community. Our content focuses on various
             aspects of technology, software development, and related fields.
